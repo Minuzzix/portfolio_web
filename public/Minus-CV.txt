@@ -1,0 +1,31 @@
+Minus
+Mobile Developer
+Email: kpp1234@gmail.com
+
+Profile
+Mobile developer with experience building practical products and workflow-driven applications. Focused on Flutter and Java, with additional frontend experience using React, JavaScript, and Bootstrap. Interested in creating software that is useful, modern, and visually polished.
+
+Skills
+- Flutter
+- Java
+- React
+- JavaScript
+- Bootstrap
+
+Work Experience
+MMT
+Mobile Developer
+Duration: 1 year and 4 months
+
+Worked on real-world mobile product development by building features, improving workflow-focused interfaces, and supporting reliable application delivery in a production environment. Contributed to practical business solutions and strengthened experience in collaboration, implementation, and product-minded development.
+
+Projects
+Distribution Management System
+Tech: Flutter
+
+Built a mobile system for distribution workflows, helping support task coordination, process visibility, and easier mobile-based operations. Focused on improving clarity and speed for everyday operational use.
+
+Warehouse Management System
+Tech: Flutter
+
+Built a Flutter project for warehouse-related workflows with an emphasis on tracking, inventory visibility, and management support. Designed to simplify complex operational tasks into a more usable mobile experience.
